@@ -1,0 +1,51 @@
+
+body{
+    text-align: center;
+    background-color: #63aac0;
+    
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 2px;;
+    
+}
+/* .btn:hover{
+    background-color:green ;
+    color: #D95080;
+    cursor: pointer;
+} */
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+}
+
+.yellow{
+    background-color: #D95080;
+}
+.blue{
+    background-color:orange;
+}
+
+.orange{
+    background-color: darkslateblue;
+}
+
+
+.purple{
+    background-color:purple;
+}
+.flash{
+    background-color: white;
+
+}
+.userFlash{
+    background-color:white;
+}
+.btnFlash{
+    background-color: white;
+}
